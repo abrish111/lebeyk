@@ -17,9 +17,9 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   title:
-    'Lebeyk Foreign Employment Agency - #1 International Recruitment Agency in Ethiopia | Work Abroad',
+    'Asli Foreign Employment Agency - #1 International Recruitment Agency in Ethiopia | Work Abroad',
   description:
-    'Lebeyk Foreign Employment Agency connects Ethiopian job seekers with trusted global employers across the Gulf region through ethical and efficient recruitment. Trusted since 2010.',
+    'Asli Foreign Employment Agency connects Ethiopian job seekers with trusted global employers across the Gulf region through ethical and efficient recruitment. Trusted since 2010.',
   generator: 'v0.app',
 }
 

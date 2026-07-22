@@ -25,15 +25,15 @@ export function SiteFooter() {
           <div className="flex items-center gap-3">
             <span className="relative h-11 w-11 overflow-hidden rounded-full ring-1 ring-white/20">
               <Image
-                src="/images/lebeyk-logo.png"
-                alt="Lebeyk Foreign Employment Agency"
+                src="/images/Asli-logo.png"
+                alt="Asli Foreign Employment Agency"
                 fill
                 className="object-cover"
                 sizes="44px"
               />
             </span>
             <span className="font-serif text-2xl font-bold text-white">
-              Lebeyk
+              Asli
             </span>
           </div>
           <p className="mt-4 text-sm leading-relaxed">
@@ -55,7 +55,7 @@ export function SiteFooter() {
               <Phone className="h-4 w-4 text-white" />
             </a>
             <a
-              href="mailto:Lebeykagency@gmail.com"
+              href="mailto:Asliagency@gmail.com"
               aria-label="Email"
               className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-brand"
             >
@@ -112,10 +112,10 @@ export function SiteFooter() {
             <li className="flex items-center gap-2">
               <Mail className="h-4 w-4 shrink-0 text-gold" />
               <a
-                href="mailto:Lebeykagency@gmail.com"
+                href="mailto:Asliagency@gmail.com"
                 className="hover:text-white"
               >
-                Lebeykagency@gmail.com
+                Asliagency@gmail.com
               </a>
             </li>
             <li className="flex items-start gap-2">
@@ -131,7 +131,7 @@ export function SiteFooter() {
                   <ExternalLink className="h-3 w-3" />
                 </a>
                 <span className="mt-1 block text-white/60">
-                  Lebeyk Foreign Employment Agency
+                  Asli Foreign Employment Agency
                 </span>
               </span>
             </li>
@@ -144,7 +144,7 @@ export function SiteFooter() {
           </h4>
           <div className="mt-4 overflow-hidden rounded-xl border border-white/15">
             <iframe
-              title="Lebeyk Foreign Employment Agency - Seka Business Center, Piasa, Addis Ababa"
+              title="Asli Foreign Employment Agency - Seka Business Center, Piasa, Addis Ababa"
               src={`https://maps.google.com/maps?q=${MAPS_QUERY}&z=15&output=embed`}
               className="h-48 w-full"
               loading="lazy"
@@ -165,7 +165,7 @@ export function SiteFooter() {
 
       <div className="border-t border-white/10 py-6">
         <p className="text-center text-sm text-white/60">
-          &copy; {new Date().getFullYear()} Lebeyk Foreign Employment Agency.
+          &copy; {new Date().getFullYear()} Asli Foreign Employment Agency.
           All rights reserved.
         </p>
       </div>

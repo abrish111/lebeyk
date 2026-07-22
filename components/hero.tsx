@@ -56,7 +56,7 @@ export function Hero() {
             <div className="relative h-64 w-64 md:h-72 md:w-72">
               <Image
                 src="/images/hero-emblem.png"
-                alt="Lebeyk Foreign Employment Agency emblem"
+                alt="Asli Foreign Employment Agency emblem"
                 fill
                 priority
                 className="object-contain"

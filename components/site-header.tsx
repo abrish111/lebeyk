@@ -37,8 +37,8 @@ export function SiteHeader() {
         <a href="#home" className="flex items-center gap-3">
           <span className="relative h-11 w-11 overflow-hidden rounded-full ring-1 ring-border">
             <Image
-              src="/images/lebeyk-logo.png"
-              alt="Lebeyk Foreign Employment Agency"
+              src="/images/Asli-logo.png"
+              alt="Asli Foreign Employment Agency"
               fill
               className="object-cover"
               sizes="44px"
@@ -46,7 +46,7 @@ export function SiteHeader() {
           </span>
           <span className="flex flex-col leading-tight">
             <span className="font-serif text-2xl font-bold text-brand">
-              Lebeyk
+              Asli
             </span>
             <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
               Foreign Employment Agency
